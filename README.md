@@ -216,5 +216,8 @@ It is a small release check for the boring Arabic and RTL mistakes that should n
 PRs are welcome if they make Arabic release QA stricter, clearer, or easier to run without turning
 the tool into a heavy platform.
 
-Regards,
-The CTO.
+## About
+
+This project is maintained under the [mara](https://github.com/mara-org) on GitHub.
+
+Created by our CTO [@gqnxx](https://github.com/gqnxx)
