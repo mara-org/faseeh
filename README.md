@@ -12,8 +12,6 @@ No API. No cloud upload. No database. No LLM.
 
 ![Faseeh demo](docs/assets/mara-faseeh-demo.gif)
 
-[MP4 demo](docs/assets/mara-faseeh-demo.mp4)
-
 ## Install
 
 ```bash
